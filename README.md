@@ -1,6 +1,6 @@
 # Gunra Ransomware (Conti-based) Decryption Tool
 
-> **이 도구는 PurpleHound 팀의 "Conti 기반 Gunra 랜섬웨어 리눅스 변종 심층 분석 보고서"에 기반하여 제작되었습니다. 전체 분석 내용이 궁금하시다면 아래 블로그 링크를 참조해 주십시오.**
+> **이 도구는 PurpleHound 팀의 "Conti 기반 Gunra 랜섬웨어 리눅스 변종의 암호화 취약점 분석 보고서"에 기반하여 제작되었습니다. 전체 분석 내용이 궁금하시다면 아래 블로그 링크를 참조해 주십시오.**
 >
 > **[➡️ 전체 분석 보고서 읽기 (블로그 링크)](https://blog.78researchlab.com/25adb461-3e5b-8025-b7de-e961eff124b4)**
 > **[➡️ 78ResearchLab 홈페이지](https://www.78researchlab.com/)**
